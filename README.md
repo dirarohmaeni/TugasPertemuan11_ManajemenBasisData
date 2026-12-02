@@ -44,7 +44,7 @@ Database yang dibuat bernama `akademik_video11` dan terdiri dari tiga tabel:
 
 Video tutorial proses perancangan hingga visualisasi database dapat diakses melalui Google Drive:
 
-**Link Video:** [Masukkan link Google Drive di sini]
+**Link Video:** [https://drive.google.com/drive/folders/16gqkFVcbkWDID-vs0IGdPkqBgGY6ilxh]
 
 ## Dokumentasi Desain
 
