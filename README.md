@@ -49,6 +49,10 @@ Video tutorial proses perancangan hingga visualisasi database dapat diakses mela
 ## Dokumentasi Desain
 
 File rancangan ERD dan dokumentasi visualisasi database tersedia pada repository GitHub ini.
+1. Perancangan ERD di diagrams.net
+   ![Desain ERD](erd-design.png)
+2. Visualisasi Relasi di phpMyAdmin
+   ![Desain](erd-design.png)
 
 ## Kesimpulan
 
